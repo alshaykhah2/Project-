@@ -1,5 +1,7 @@
 **System:** Python 3 in Jupyter Notebook, with NumPy, Pandas, Matplotlib and SciPy (spearmanr, pearsonr, skew).
 
+Dataset: UCI Student Performance (Portuguese course), 649 students.
+
 **Steps:**
 1. Loaded the CSV and kept the original unchanged in `original`. All changes were made on a copy, `df`.
 2. Inspected the data: shape, data types, missing values, duplicates and outliers (IQR rule).
